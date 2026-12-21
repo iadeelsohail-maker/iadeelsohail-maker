@@ -25,11 +25,11 @@ I find what holds a site back in Google and AI search, fix it, and then show the
 
 ### 🤖 How I use Claude
 
-- **Search Console review workflow:** reads a GSC export and returns a plain-language verdict and an action list (quick wins, content decay, CTR gaps, cannibalization)
+- **[Search Console review workflow](https://github.com/iadeelsohail-maker/claude-gsc-review-workflow):** a Claude Code skill that turns a GSC export into a verdict and 2–4 actions (testing-phase pages, near-page-1 long tail, content gaps, noise to ignore), plus a verifier script that re-checks every number in the report against the raw export
 - **Content pipeline skill:** research → outline → publish-ready HTML, following one content plan
 - **GSC MCP connection:** queries live Search Console data inside Claude for audits and reports
 
-Every output gets checked before it ships: numbers are matched back to the original GSC or GA4 data, and claims are checked against the live page.
+Every output gets checked before it ships: code does the arithmetic, numbers are matched back to the original GSC or GA4 data, and claims are checked against the live page.
 
 ### 🧰 Tools
 
@@ -37,7 +37,8 @@ Every output gets checked before it ships: numbers are matched back to the origi
 
 ### 📂 On this profile
 
-The pinned repos below hold SEO fixes shipped as pull requests (meta templates, schema, sitemaps, redirects, automated SEO checks) and write-ups of my Claude workflows.
+- **[seo-engineering-demo](https://github.com/iadeelsohail-maker/seo-engineering-demo):** 7 technical SEO fixes shipped as [pull requests](https://github.com/iadeelsohail-maker/seo-engineering-demo/pulls?q=is%3Amerged) on a Next.js site: meta, headings, server-side rendering for AI crawlers, sitemap and robots.txt, 301 redirects and canonicals, JSON-LD schema, and an automated SEO check in GitHub Actions
+- **[claude-gsc-review-workflow](https://github.com/iadeelsohail-maker/claude-gsc-review-workflow):** the Search Console review skill above, with its verifier and tests
 
 ---
 
