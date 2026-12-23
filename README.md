@@ -31,13 +31,22 @@ I find what holds a site back in Google and AI search, fix it, and then show the
 
 Every output gets checked before it ships: code does the arithmetic, numbers are matched back to the original GSC or GA4 data, and claims are checked against the live page.
 
+### 🔍 How I audit for AI search (GEO / AEO)
+
+1. **Can every crawler read it?** Content in the server HTML, not only after JavaScript. Search bots (OAI-SearchBot, Claude-SearchBot, PerplexityBot) allowed, and treated separately from training bots.
+2. **Does the page answer the question?** Question headings, a short answer that makes sense when quoted alone, facts in tables, a one-line definition near the top.
+3. **Can it be trusted?** A named author with credentials, a visible update date that matches the schema, sources linked.
+4. **Measure, then enforce.** Score before and after, and add the rule to CI so it can't quietly break.
+
+I run these audits in Claude Code with open-source SEO skills (such as the GEO checklist in [claude-seo](https://github.com/AgriciDaniel/claude-seo)) plus my own workflows. I follow Google's position that optimizing for AI search is still SEO, so no llms.txt hype and no writing for word counts. Example: [GEO/AEO audit PR](https://github.com/iadeelsohail-maker/seo-engineering-demo/pull/8), readiness score 51 → 78/100.
+
 ### 🧰 Tools
 
 `Google Search Console` `GA4` `Screaming Frog` `Semrush` `Ahrefs` `Claude Code` `MCP` `Git / GitHub` `WordPress` `Shopify` `Next.js`
 
 ### 📂 On this profile
 
-- **[seo-engineering-demo](https://github.com/iadeelsohail-maker/seo-engineering-demo):** 7 technical SEO fixes shipped as [pull requests](https://github.com/iadeelsohail-maker/seo-engineering-demo/pulls?q=is%3Amerged) on a Next.js site: meta, headings, server-side rendering for AI crawlers, sitemap and robots.txt, 301 redirects and canonicals, JSON-LD schema, and an automated SEO check in GitHub Actions
+- **[seo-engineering-demo](https://github.com/iadeelsohail-maker/seo-engineering-demo):** 7 technical SEO fixes shipped as [pull requests](https://github.com/iadeelsohail-maker/seo-engineering-demo/pulls?q=is%3Apr) on a Next.js site: meta, headings, server-side rendering for AI crawlers, sitemap and robots.txt, 301 redirects and canonicals, JSON-LD schema, and an automated SEO check in GitHub Actions. Then a GEO/AEO audit and fixes (PR #8)
 - **[claude-gsc-review-workflow](https://github.com/iadeelsohail-maker/claude-gsc-review-workflow):** the Search Console review skill above, with its verifier and tests
 
 ---
