@@ -9,8 +9,8 @@ I find what holds a site back in Google and AI search, fix it, and then show the
 
 ### 📈 Results
 
-- **$497K organic search revenue** for a US e-commerce brand in 2025 (+463.8% YoY)
-- **$305K organic search revenue** for a second US e-commerce brand in 2025 (+379.9% YoY)
+- **$497K organic search revenue** for a US e-commerce brand in 2025 (October up 133% YoY)
+- **$305K organic search revenue** for a second US e-commerce brand in 2025 (Q1 up 60% on Q4 2024)
 - **74.9% of revenue from AI assistant referrals and organic search** for a fragrance e-commerce brand (Aug–Nov 2026), through GEO / AEO
 - **89.8K clicks from 558K impressions at a 16.08% CTR** for one client (Jan–Sep 2026, Search Console)
 
